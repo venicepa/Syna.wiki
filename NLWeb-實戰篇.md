@@ -27,3 +27,6 @@ Qdrant 官方發布了 1.16.0 以上的新版本，大幅修改了底層的 API 
 強制將虛擬環境中的 `qdrant-client` 降級回相容的版本。
 ```bash
 pip install "qdrant-client<1.16.0"
+
+
+## 2. 幽靈資料庫作祟-降級後依然報錯
